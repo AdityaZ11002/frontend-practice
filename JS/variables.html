@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variable in Js</title>
+</head>
+<body>
+    <h2>Variable in JS</h2>
+    <script type="text/javascript">
+        
+        //var -redaclare -older 
+        var a = 10;
+        console.log(a);
+        var a = 20;
+        console.log(a);
+        a = 30;
+        console.log(a);
+        var a= 40;
+        console.log(a);
+        
+
+        //function scoped
+        function Ex() {
+            var z=10;
+            console.log(z);
+        }
+        Ex();
+        // console.log(z); //Error because out of the function block cannot get output.
+
+
+        // block Scope
+        {
+            var x = 200;
+            console.log(x); // 200
+        }
+        console.log(x); // 200     no error
+
+
+
+
+
+
+
+
+
+
+
+
+
+                //*//
+
+        //let
+        let b = 10;
+        console.log(b); //10
+
+        //redeclaration
+        // let b = 20;
+        // console.log(b); //Error
+
+        //re-assign
+        b = 50;
+        console.log(b);
+        
+        //block scoped
+        {
+            let x = 100;
+            console.log("value of x is "+x);
+            document.writeln("value of x is "+ x);
+
+        }
+        // console.log(x); // error because cannot write code out of the block
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                    //*//
+
+        //const
+        const pi = 3.14;
+        console.log(pi);
+        // pi =2.143;
+        //console.log(pi); // Error
+
+        // Block scope
+        {
+            const pi = 3.34;
+            console.log(y);
+        }
+        console.log(y); // error  because cannot write code out of the block
+
+
+
+    </script>
+    
+</body>
+</html>

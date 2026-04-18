@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation in CSS</title>
+    <style>
+        body {
+            width: 100px;
+            height: 100px;
+            background-color: yellow;
+            animation-name: changecolor;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+        }
+
+        h1 {
+            animation-name: fadeIn;
+            animation-name: fadeOut;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes changecolor {
+            0% {background-color: red;}
+            25% {background-color: blueviolet;}
+            50% {background-color: yellow;}
+            75% {background-color: green;}
+            100% {background-color: royalblue;}
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0;
+            }
+            100% {
+                opacity: 1;
+            }  
+        }
+
+        @keyframes fadeOut {
+            0% {
+                opacity: 1;
+            }
+            100% {
+                opacity: 0;
+            }  
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Hello World</h1>
+</body>
+</html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>From Validation</title>
+</head>
+<body>
+    <form>
+        <h2>Login From</h2>
+        <!--
+           1) "^[A-Za-z]{2,20}$" => first name
+           2) "^[A-Z]{1}[a-z]{1,20}$" => title case
+           3) "^[A-Z]{1}[a-z]{1,30}[ ]{1}[A-Z]{1,30}[a-z]{1,30}$" => First & Last name (Aditya Zurmure)  
+        -->
+        <lable for="name">Name :</lable>
+        <input type="text" id="name" placeholder="Enter name" name="username" pattern="^[A-Z]{1}[a-z]{1,30}[ ]{1}[A-Z]{0,30}[a-z]{0,30}$" title="First letter should be upper!">
+
+        <br>
+        <br>
+        <!-- Phone Number
+        1) 879-858-5545 =>"^\d{3}-\d{3}-\d{4}$"
+        2) (6,7,8,9)\d => 8798585545 = "^[6-9]{1}\d{9}$"
+        3) +91-879-858-5545 => "^+91-[6-9]{1}\d{2}-\d{3}-\d{4}$" 
+        4) Any Country => "^+[1-9]{1,3}\d{10}$"  -->
+        <lable for="phone">Phone number :</lable>
+        <input type="tel" id="phone" placeholder="Enter mobile number" name="phone"  pattern="^+91-[6-9]{1}\d{2}-\d{3}-\d{4}$"
+        title="Enter ten digits">
+
+        <br>
+        <br>
+        <!-- 
+         1) . => It consider any number characters 
+
+         2) Pattern without Lookaheads => "^[A-Za-z\d@$!% *? &#]{8,}$"
+
+         3) Atlist 1 uppercase, lowercase, digit, special charater =>"^.*[A-Z]{1}[a-z]{1}[0-9]{1}[!@#$%^&*+?]{1}[A-Za-z\d@$!%*?&]{8,}$"
+            - Explanation:
+            This regex pattern appears to be validating passwords with the following requirements:
+            - Must start with any characters (^.*)
+            - Must contain at least one uppercase letter ([A-Z]{1})
+            - Must contain at least one lowercase letter ([a-z]{1})
+            - Must contain at least one digit ([0-9]{1})
+            - Must contain at least one special character ([!@#$%^&*+?]{1})
+            - Must end with at least 8 characters from the allowed set ([A-Za-z\d@$!%*?&]{8,}$) 
+
+         4) Uppercase,Lowercase, Digits, Special Characters => "^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&#])[A-Za-z\d@$!%*?&#]{12,}$"
+           - Explanation:
+           - ( ?=.* [a-z]) : At least one lowercase letter.
+           - ( ?=.* [A-Z]) : At least one uppercase letter.
+           - ( ?=.* \d) : At least one digit.
+           - ( ?=.* [@$!% *? &#]) : At least one special character.            
+           - [A-Za-z\d@$!% *? &#]{12,} : Minimum 12 characters long.
+
+         5) Q. Customizable Pattern for Password Validation ?
+             - Minimum 10 characters
+             - Must contain at least 2 digits
+             - Must contain at least 2 uppercase letters
+             - Must contain 1 special character from !, #, % , or *
+            Answer=> "^(?=(.*\d){2,})(?=(.*[A-Z]){2,})(?=.*[!#%*])[A-Za-z\d!#%*]{10,}$" 
+        -->
+        <lable for="pwd">Password :</lable>
+        <input type="text" id="pwd" placeholder="Enter password" name="pwd" pattern="^(?=(.*\d){2,})(?=(.*[A-Z]){2,})(?=.*[!#%*])[A-Za-z\d!#%*]{10,}$"
+        required autocomplete="off" title="atleast 8 characters">
+
+        <br>
+        <br>
+        <button type="submit">Login</button>
+    </form>
+</body>
+</html>

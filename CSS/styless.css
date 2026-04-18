@@ -1,0 +1,45 @@
+/* Universal Selector - '*' */
+*{
+    color: red;
+}
+
+
+
+/* group Selector - ',' */
+p , h1 {
+    background-color: yellow;
+}
+
+
+
+/* Tag/Element Selector */
+h1 {
+    color: red;
+}
+
+p {
+    color: blue;
+}
+
+
+
+/* id Selector - '#' */
+
+#para {
+    background-color: green;
+}
+
+#heading {
+    background-color: yellow;
+}
+
+
+
+/* class Selector - '.' */
+.podd { 
+    text-align: center;
+}
+.uline {
+    text-decoration: underline;
+}
+

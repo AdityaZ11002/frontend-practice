@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+    <label>Enter Name: </label>
+    <input type="text" name="username" placeholder="First name">
+    <input type="text" name="username" placeholder="Second Name">
+
+    <button onclick="showValue()">Click Me</button>
+
+    <p id="demo" style="color: blue;"></p>
+
+    <script>
+        function showValue() {
+            // Get all elements with name="username"
+            let users = document.getElementsByName("username");
+            let allValues = "";
+
+            for (let i = 0; i < users.length; i++) {
+                allValues += users[i].value + " ";
+            }
+
+            // Display all collected values
+            document.getElementById("demo").innerText = allValues.trim();
+        }
+    </script>
+
+</body>
+</html>

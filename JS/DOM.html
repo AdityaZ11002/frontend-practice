@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM in JS</title>
+</head>
+<body>
+
+    <h1 id="heading">Heading</h1>
+    <h2 id="h2">Heading</h2>
+    <p class="para">Para 1</p>
+    <p class="para">Para 2</p>
+    <p class="para">Para 3</p>
+    <p class="para 3">Para 3</p>
+    <p class="para">Para 4</p>
+
+    <button onclick="change()">Click for change</button>
+
+    <script>
+        
+        // document.getElementById("heading").textContent = "Hello JavaScript!!!";
+        const h1 = document.getElementById("heading");
+        h1.innerHTML = "<i>Hello Javascript!!</i>";
+        h1.style.color = "blue";
+        h1.style.backgroundColor = "pink";
+        h1.style.fontSize = "38px";
+
+        // Initial styling (runs when the script is loaded)
+        document.querySelector("#h2").style.backgroundColor = "purple";
+        const para = document.querySelectorAll('.p'); // Selects all elements with class 'p' (Note: The HTML uses 'para' as the main class)
+        for(let i = 0; i < para.length; i++) {
+            para[i].style.backgroundColor = "pink";
+        }
+
+        // Commented-out block from the image
+        /*
+        // const paras = document.getElementsByClassName('p');
+        // for(i = 0; i < paras.length; i++) {
+        //     paras[i].style.backgroundColor = "yellow";
+        //     paras[i].style.fontWeight = "bold";
+        //     paras[i].innerText = "Odd para";
+        // }
+        */
+
+        // Function called by the button click
+        function change() {
+            // Target specific paragraphs by their index in the document
+            document.getElementsByTagName('p')[0].style.color = "red"; // 1 para
+            document.getElementsByTagName('p')[1].style.color = "yellow"; // 2 para
+            document.getElementsByTagName('p')[3].style.backgroundColor = "cyan"; // 4 para (This is the fourth <p> element)
+
+            // Select all paragraphs and loop through them
+            const para = document.getElementsByTagName('p');
+            for(i = 0; i < para.length; i++) {
+                para[i].style.backgroundColor = "cyan";
+                para[i].style.fontSize = "30px";
+            }
+            
+            // Change the text content and innerHTML of the headings
+            document.getElementById('heading').textContent = "DOM in javascript";
+            document.getElementById('h2').innerHTML = "<h1>DOM JS</h1>";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="yes">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>capta form</title>
+</head>
+<body>
+    <h1>Captcha From</h1>
+    <form autocomplete="on">
+        <br>
+        <br>
+
+        <fieldset>
+            <br>
+            <legend>Information</legend>
+            <br>
+            <label for="Captcha"> Enter Captcha* : </label>
+            <input type="text" id="Captcha" name="captcha" required>
+            <br>
+            <br>
+            <label for="name">Name :</label>
+            <input type="text" id="name" name="username">
+            <br>
+            <br>
+            <label for="mail">Email :</label>
+            <input type="email" id="mail" name="email" placeholder="adityazurmure99@gmail.com">
+            <br>
+            <br>
+            <label for="pwd">Password :</label>
+            <input type="password" id="pwd" name="password" placeholder="Enter Password" title="Atleast 6 character long">
+            <br>
+            <br>
+            <label for="age">Age :</label>
+            <input type="number" id="age" name="Age" max="100" min="1" value="23">
+            <br>
+            <br>
+        </fieldset>
+
+        <br>
+        <br>
+
+        <fieldset>
+            <br>
+            <legend>Extra Information</legend>
+            <br>
+            <label>Date :</label>
+            <input type="date">
+            <br>
+            <br>
+            <label>Time : </label>
+            <input type="time">
+            <br>
+            <br>
+            <label>Date & Time :</label>
+            <input type="datetime-local">
+            <br>
+            <br>
+            <label>Enter url :</label>
+            <input type="url">
+            <br> 
+            <br>
+        </fieldset>
+
+        <fieldset>
+            <br>
+            <legend>Various Input type</legend>
+            <br>
+
+            <label>choose tech</label>
+            <label> <input type="checkbox" name="option1" value="html" checked> HTML </label>
+            <label> <input type="checkbox" name="option2" value="css" required> CSS </label>
+            <label> <input type="checkbox" name="option3" value="js"> JS </label>
+
+            <br>
+            <br>
+            <label>Gender :</label>
+            <label> <input type="radio" name="gender" value="Male"> Male </label>
+            <label> <input type="radio" name="gender" value="Female"> Female </label>
+         
+            <br>
+            <br>
+            <label for="file">Upload Resume :</label>
+            <input type="file" name="Upload" accept=".png, .pdf" id="file">
+
+            <br>
+            <br>
+            <label for="range">Rate (HTML 10):</label>
+            <input type="range" min="1" max="10" name="range" id="range" value="0">
+            <br>
+            <br>
+            <label for="range">Rate (HTML 10):</label>
+            <input type="color" min="1" max="10" name="range" id="range">
+            <br>
+            <br>
+            <label for="range">Rate (HTML 10):</label>
+            <input type="hidden" min="1" max="10" name="range" id="range">
+            <br>
+            <br>
+            <label for="range">Rate (HTML 10):</label>
+            <input type="image" min="1" max="10" name="range" id="range">
+            <br>
+            <br>
+            <label for="range">Rate (HTML 10):</label>
+            <input type="tel" min="1" max="10" name="range" id="range">
+            <br>
+            <br>
+            <label for="range">Rate (HTML 10):</label>
+            <input type="search" min="1" max="10" name="range" id="range">
+            <br> 
+            <br>
+        </fieldset>
+        
+        <br>
+        <br>
+        <label>Select Tech :</label>
+        <select>
+            <option value="java">Java</option>
+            <option value="front end">Front end</option>
+            <option value="sql">Sql</option>
+        </select>
+
+        <br>
+        <br>
+        <label for="comments">Your comments :</label>
+        <textarea id="comments" name="comments" rows="5" cols="30" placeholder="Enter your comments here...">
+        </textarea>
+
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>

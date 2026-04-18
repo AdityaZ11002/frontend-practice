@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation</title>
+    <style>
+        div {
+            background-color: aqua;
+            color: blue; /* Note: The image shows 'color: blue;' but the div has no text, so this color isn't visible */
+            border: 4px solid blue; 
+            height: 100px;
+            width: 100px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>DOM manipulation</h1>
+    <h4>Add or remove elements</h4>
+
+    <button onclick="addBox()">Add Box</button>
+    <button onclick="removeBox()">Remove box</button>
+    <br>
+
+    <script>
+        // Function to create and add a new div element
+        function addBox() {
+            // Select the body element
+            let b = document.querySelector("body");
+            
+            // Create a new div element
+            let myDiv = document.createElement("div");
+            
+            // Append the new div to the body
+            b.appendChild(myDiv);
+        }
+
+        // Function to remove the first div element found in the body
+        function removeBox() {
+            // Select the body element (the parent)
+            let b = document.querySelector("body");
+            
+            // Select the first div element inside the body (the child to be removed)
+            let divItem = document.querySelector("div");
+            
+            // Remove the child element from its parent
+            b.removeChild(divItem);
+        }
+    </script>
+
+</body>
+</html>
